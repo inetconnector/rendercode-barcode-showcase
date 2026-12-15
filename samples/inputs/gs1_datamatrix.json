@@ -1,0 +1,7 @@
+{
+  "symbology": "gs1_datamatrix",
+  "data": "(01)04012345678901(17)281231(10)BATCH42",
+  "format": "svg",
+  "scale": 4,
+  "quietZone": 4
+}
